@@ -1,4 +1,7 @@
 Welcome to the TiberiumRim wiki!
 
-This is to help out players of our mod.
-And also to keep track of everything.
+This wiki will explain every single Plant, Object, Building, Item, Clothing or Weapon of Tiberium Rim.
+
+TiberiumRim started as a little idea I once had and got working with the help of Profugo.
+It now is a project to bring the **entire** Tiberium universe to our beloved RimWorld.
+
